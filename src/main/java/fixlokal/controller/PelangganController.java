@@ -21,7 +21,6 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 
-/** Dashboard Pelanggan: sidebar + halaman Cari Jasa / Riwayat Pesanan. */
 public class PelangganController {
     private final Pelanggan pelanggan = (Pelanggan) AppContext.penggunaAktif;
     private final BorderPane root = new BorderPane();
